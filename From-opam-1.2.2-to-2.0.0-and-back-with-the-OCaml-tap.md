@@ -1,7 +1,4 @@
-With these instructions you can try 2.0.0 for your day to day
-work but quickly and safely go back to 1.2.2 if you hit a wall.
-This maintains the setup and switches in both version entirely 
-isolated.
+With these instructions you can try 2.0.0's pre-releases for your day to day work but quickly and safely go back to 1.2.2 if you hit a wall. This maintains the setup and switches in both version entirely isolated.
 
 Going to 2.0.0 for the first time:
 
