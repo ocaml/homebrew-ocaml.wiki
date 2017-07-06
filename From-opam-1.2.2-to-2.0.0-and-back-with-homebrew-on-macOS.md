@@ -1,6 +1,3 @@
-From opam 1.2.2 to 2.0.0 and back with homebrew on macOS
---------------------------------------------------------
-
 With these instructions you can try 2.0.0 for your day to day
 work but quickly and safely go back to 1.2.2 if you hit a wall.
 This maintains the switches in one version and the other 
